@@ -1,5 +1,3 @@
-Welcome to the RedSoxQuiz wiki!
-
 [AWS collateral, lambda function etc](https://console.aws.amazon.com/lambda/home?region=us-east-1#/functions?display=list)
 
 [Alexa skill colleteral aka Amazon Developer Portal](https://developer.amazon.com/home.html)
